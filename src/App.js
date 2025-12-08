@@ -1,23 +1,19 @@
-import logo from './logo.svg';
 import './App.css';
+import BookList from './BookList';
 
 function App() {
+  const books = [
+    { id: 1, title: 'The Lord of the Rings', author: 'J.R.R. Tolkien' },
+    { id: 2, title: 'The Hobbit', author: 'J.R.R. Tolkien' },
+    { id: 3, title: 'The Silmarillion', author: 'J.R.R. Tolkien' },
+  ];
+
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <h1>Book List</h1>
       </header>
+      <BookList books={books} />
     </div>
   );
 }

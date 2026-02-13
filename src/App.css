@@ -19,3 +19,7 @@
   margin-bottom: 1rem;
   border-radius: 4px;
 }
+
+.book-item h3 {
+  color: blue;
+}
